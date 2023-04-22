@@ -1,0 +1,1 @@
+[How to pull the images from private repository ( nexus ) to k8s kubeadm cluster](https://github.com/DeekshithSN/CICD_Java_gradle_application/wiki/How-to-pull-the-images-from-private-repository-(-nexus-)-to-k8s-kubeadm-cluster)
