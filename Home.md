@@ -1,0 +1,1 @@
+[Creating Docker hosted repository in Nexus and pushing the docker image through Jenkins](https://github.com/DeekshithSN/CICD_Java_gradle_application/wiki/Creating-Docker-hosted-repository-in-Nexus-and-pushing-the-docker-image-through-Jenkins)
